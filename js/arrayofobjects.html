@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Array of Objects in JavaScript</h1>
+    <script>
+        let people =[
+            {name:"John",age:20,city:"New York"},
+            {name:"Alice",age:22,city:"Los Angeles"},
+            {name:"Bob",age:19,city:"Chicago"}
+        ];
+        for(let i=0;i<people.length;i++){
+            document.write("Name: ",people[i].name,"<br>");
+            document.write("Age: ",people[i].age,"<br>");
+            document.write("City: ",people[i].city,"<br><br>");
+        }
+    </script>
+</body>
+</html>
